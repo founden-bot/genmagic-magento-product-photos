@@ -4,7 +4,7 @@ Verified **2026-12-13** production benchmark covering **67 AI image models, 33 A
 
 - **API Quickstart**: https://genmagic.co/developers?utm_source=github&utm_medium=comparison&utm_campaign=benchmarks-2027
 - **Instant API Key (free starter credit)**: https://genmagic.co/get-api-key?utm_source=github&utm_medium=comparison&utm_campaign=benchmarks-2027
-- **Team Credit Packs ($149/mo Agency, $250-$1,000 non-expiring packs, 25 free seats)**: https://genmagic.co/pricing?utm_source=github&utm_medium=comparison&utm_campaign=benchmarks-2027
+- **Team Credit Packs ($149/mo Agency, $250-$1,000 packs, valid for 12 months, 25 free seats)**: https://genmagic.co/pricing?utm_source=github&utm_medium=comparison&utm_campaign=benchmarks-2027
 - **Failed renders**: Automatically charged $0.00. Every response returns `X-Cost-Cents`.
 
 ## 2027 AI Video API Comparison (Measured 30-Day Production Latency)
